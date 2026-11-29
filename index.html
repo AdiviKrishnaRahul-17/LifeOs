@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f7f2">
+
+    <meta name="description" content="LifeOS is a personal workspace to organize tasks, habits, goals, notes and everyday activities.">
+
+    <title>LifeOS — Personal Workspace</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a class="brand" href="#" data-view="dashboard">
+            LifeOS<span>.</span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="navigation">
+
+            <button class="nav-link active" data-view="dashboard">
+                <span>⌂</span> Overview
+            </button>
+
+            <button class="nav-link" data-view="tasks">
+                <span>☷</span> My Tasks
+            </button>
+
+            <button class="nav-link" data-view="calendar">
+                <span>▦</span> Calendar
+            </button>
+
+            <button class="nav-link" data-view="habits">
+                <span>◷</span> Habits
+            </button>
+
+            <button class="nav-link" data-view="goals">
+                <span>◎</span> Goals
+            </button>
+
+            <button class="nav-link" data-view="notes">
+                <span>▤</span> Notes
+            </button>
+
+            <button class="nav-link" data-view="journal">
+                <span>✎</span> Journal
+            </button>
+
+            <button class="nav-link" data-view="focus">
+                <span>◴</span> Focus
+            </button>
+
+            <button class="nav-link" data-view="analytics">
+                <span>▥</span> Analytics
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <button class="nav-link" data-view="settings">
+                <span>⚙</span> Settings
+            </button>
+
+            <p>LifeOS · Personal Edition</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <p class="topbar-date" id="headerDate"></p>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="secondary-btn" id="themeButton">
+                    ◐ Theme
+                </button>
+
+                <button class="primary-btn" id="quickAdd">
+                    + New Task
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- DYNAMIC PAGE CONTENT -->
+        <section id="appContent" class="content">
+
+            <div class="loading">
+                Loading your workspace...
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            Made for everyday progress. <span>LifeOS.</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
